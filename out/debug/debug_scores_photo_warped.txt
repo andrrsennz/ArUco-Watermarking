@@ -1,0 +1,6 @@
+BEST metric=157.6322 scale=1.0100 x0=176 y0=51 pitch=18.1800
+score_min=-11.3599
+score_p05=-0.7231
+score_p50=0.0000
+score_p95=157.6322
+score_max=168.2764

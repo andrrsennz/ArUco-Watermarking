@@ -1,0 +1,9 @@
+BEST scale=1.000 dx=2 dy=-6 pitch=18.000
+metric(p95-p50)=172.3788
+score_min=-1.6827
+score_p05=0.0000
+score_p50=0.0000
+score_p95=172.3788
+score_max=190.9913
+thr_used=60.3326
+ones=193 / 684

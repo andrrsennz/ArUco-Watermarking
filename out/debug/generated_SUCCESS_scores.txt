@@ -1,0 +1,2 @@
+SUCCESS metric=170.1038 x0=185.00 y0=60.00 pitch=18.0000 thr=2.3966
+url=https://v.example/x/c6cf187e

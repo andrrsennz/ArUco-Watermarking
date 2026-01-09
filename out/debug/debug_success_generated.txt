@@ -1,0 +1,3 @@
+SUCCESS rank=0 metric=214.8502 scale=1.0000 x0=182 y0=57 pitch=18.0000 thr=0.0000
+ones=210/464
+url=https://v.example/x/c6cf187e
